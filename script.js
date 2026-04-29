@@ -7,6 +7,7 @@ let errorEl=document.getElementById("error-msg")
 
 inputBtn.addEventListener("click", function () {
     if(inputEl.value>0){
+        errorEl.innerText=""
     let metreCon = parseFloat(inputEl.value) * 3.281
     let feetCon = parseFloat(inputEl.value) * 0.3048
     lenEl.innerText = `20 metres = ${metreCon.toFixed(2)} feet | 20 feet = ${feetCon.toFixed(2)} metres`

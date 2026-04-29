@@ -3,7 +3,8 @@
     padding: 0;
 
 }
-body{
+
+body {
     display: flex;
     height: 50vh;
     justify-content: center;
@@ -17,12 +18,15 @@ body{
     gap: 10px;
 }
 
+
+
 h1,
 #input-value,
 input-btn {
     color: white;
 }
-#input-value{
+
+#input-value {
     text-align: center;
     font-size: x-large;
     border: 1px solid white;
@@ -32,41 +36,101 @@ input-btn {
     font-size: 2.5rem;
 
 }
-#input-btn{
+
+#input-btn {
     padding: 5px 20px 5px 20px;
     border-radius: 3px;
     border: none;
-    font-weight: 500;
+    font-weight: 700;
     background-color: white;
     color: black;
 }
-.conversions{ 
+
+.conversions {
     background-color: #1F2937;
     display: flex;
     flex-direction: column;
     justify-content: center;
     /* align-items: center; */
+    text-align: center;
     gap: 1rem;
     padding: 3rem;
+    height: 260px;
+    width: 40rem;
+    /* overflow-y: auto; */
 }
+
 .length span,
 .volume span,
-.mass span{
+.mass span {
     color: #B295FF;
+    font-size: larger;
 }
+
 .length,
 .volume,
-.mass{
+.mass {
     border-radius: 5px;
     padding: 1rem 5rem 1rem 5rem;
     background-color: #273549;
 }
+
 #len-convert,
 #volume-convert,
-#mass-convert{
+#mass-convert {
     color: white;
 }
-#error-msg{
+
+#error-msg {
     color: red;
-    font-size:small;
+    font-size: small;
+}
+
+@media only screen and (max-width:420px) {
+
+    .background,
+    .conversions {
+        width: 100%;
+    }
+
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        /* important */
+        height: 100vh;
+        padding: 1rem;
+    }
+
+    .length,
+    .volume,
+    .mass {
+        padding: 1rem;
+    }
+
+    #len-convert,
+    #volume-convert,
+    #mass-convert {
+        word-wrap: break-word;
+        text-align: center;
+    }
+
+    #input-value {
+        width: 50px;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    .conversions {
+        padding: 1.5rem;
+    }
+
+    .length,
+    .volume,
+    .mass {
+        padding: 0.8rem;
+    }
 }
